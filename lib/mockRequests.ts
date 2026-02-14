@@ -1,0 +1,82 @@
+import type { Request } from "@/types";
+
+/**
+ * Mock talep verisi. Standart kullanıcı ve admin için örnek talepler.
+ */
+export const MOCK_REQUESTS: Request[] = [
+  {
+    id: "req-1",
+    title: "Şifre sıfırlama sorunu",
+    description: "E-posta ile şifre sıfırlama linki gelmiyor.",
+    category: "technical",
+    status: "pending",
+    userId: "user-standard",
+    createdAt: "2025-02-10T09:00:00Z",
+    updatedAt: "2025-02-10T09:00:00Z",
+    comments: [
+      {
+        id: "c1",
+        requestId: "req-1",
+        userId: "user-admin",
+        userName: "Admin",
+        text: "E-posta kutusunu ve spam klasörünü kontrol edin. Link 1 saat geçerlidir.",
+        createdAt: "2025-02-10T10:30:00Z",
+      },
+    ],
+  },
+  {
+    id: "req-2",
+    title: "Fatura detayı talebi",
+    description: "Ocak ayı faturasının detaylı dökümünü istiyorum.",
+    category: "billing",
+    status: "in_progress",
+    userId: "user-standard",
+    createdAt: "2025-02-08T14:30:00Z",
+    updatedAt: "2025-02-12T11:00:00Z",
+    comments: [],
+  },
+  {
+    id: "req-3",
+    title: "Yazılım güncellemesi",
+    description: "Masaüstü uygulama güncelleme hatası veriyor.",
+    category: "technical",
+    status: "resolved",
+    userId: "user-standard",
+    createdAt: "2025-02-01T10:00:00Z",
+    updatedAt: "2025-02-05T16:00:00Z",
+    comments: [],
+  },
+  {
+    id: "req-4",
+    title: "Ödeme iade talebi",
+    description: "İptal edilen sipariş için iade süreci.",
+    category: "billing",
+    status: "rejected",
+    userId: "user-admin",
+    createdAt: "2025-02-11T08:00:00Z",
+    updatedAt: "2025-02-11T12:00:00Z",
+    comments: [],
+  },
+  {
+    id: "req-5",
+    title: "Genel destek sorusu",
+    description: "Kullanım kılavuzu ve SSS erişimi.",
+    category: "support",
+    status: "resolved",
+    userId: "user-admin",
+    createdAt: "2025-02-09T13:00:00Z",
+    updatedAt: "2025-02-10T09:00:00Z",
+    comments: [],
+  },
+  {
+    id: "req-6",
+    title: "Diğer konu",
+    description: "Çeşitli genel sorular.",
+    category: "other",
+    status: "pending",
+    userId: "user-standard",
+    createdAt: "2025-02-13T17:00:00Z",
+    updatedAt: "2025-02-13T17:00:00Z",
+    comments: [],
+  },
+];

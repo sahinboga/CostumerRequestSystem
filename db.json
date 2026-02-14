@@ -1,0 +1,119 @@
+{
+  "requests": [
+    {
+      "id": "req-1",
+      "title": "Şifre sıfırlama sorunu",
+      "description": "E-posta ile şifre sıfırlama linki gelmiyor.",
+      "category": "technical",
+      "status": "resolved",
+      "userId": "user-standard",
+      "createdAt": "2025-02-10T09:00:00Z",
+      "updatedAt": "2026-02-14T11:36:37.047Z",
+      "comments": [
+        {
+          "id": "c1",
+          "requestId": "req-1",
+          "userId": "user-admin",
+          "userName": "Admin",
+          "text": "E-posta kutusunu ve spam klasörünü kontrol edin. Link 1 saat geçerlidir.",
+          "createdAt": "2025-02-10T10:30:00Z"
+        }
+      ]
+    },
+    {
+      "id": "req-2",
+      "title": "Fatura detayı talebi",
+      "description": "Ocak ayı faturasının detaylı dökümünü istiyorum.",
+      "category": "billing",
+      "status": "in_progress",
+      "userId": "user-standard",
+      "createdAt": "2025-02-08T14:30:00Z",
+      "updatedAt": "2025-02-12T11:00:00Z",
+      "comments": []
+    },
+    {
+      "id": "req-3",
+      "title": "Yazılım güncellemesi",
+      "description": "Masaüstü uygulama güncelleme hatası veriyor.",
+      "category": "technical",
+      "status": "resolved",
+      "userId": "user-standard",
+      "createdAt": "2025-02-01T10:00:00Z",
+      "updatedAt": "2025-02-05T16:00:00Z",
+      "comments": []
+    },
+    {
+      "id": "req-4",
+      "title": "Ödeme iade talebi",
+      "description": "İptal edilen sipariş için iade süreci.",
+      "category": "billing",
+      "status": "rejected",
+      "userId": "user-admin",
+      "createdAt": "2025-02-11T08:00:00Z",
+      "updatedAt": "2025-02-11T12:00:00Z",
+      "comments": []
+    },
+    {
+      "id": "req-5",
+      "title": "Genel destek sorusu",
+      "description": "Kullanım kılavuzu ve SSS erişimi.",
+      "category": "support",
+      "status": "resolved",
+      "userId": "user-admin",
+      "createdAt": "2025-02-09T13:00:00Z",
+      "updatedAt": "2025-02-10T09:00:00Z",
+      "comments": []
+    },
+    {
+      "id": "req-6",
+      "title": "Diğer konu",
+      "description": "Çeşitli genel sorular.",
+      "category": "other",
+      "status": "pending",
+      "userId": "user-standard",
+      "createdAt": "2025-02-13T17:00:00Z",
+      "updatedAt": "2025-02-13T17:00:00Z",
+      "comments": []
+    },
+    {
+      "id": "req-1771065979727",
+      "title": "Yanlış bilgilendirme",
+      "description": "test amaçılıdır",
+      "category": "technical",
+      "status": "rejected",
+      "userId": "user-standard",
+      "createdAt": "2026-02-14T10:46:19.726Z",
+      "updatedAt": "2026-02-14T10:47:25.109Z",
+      "comments": [
+        {
+          "id": "comment-1771066045108",
+          "requestId": "req-1771065979727",
+          "userId": "user-admin",
+          "userName": "Admin",
+          "text": "geçersiz talep",
+          "createdAt": "2026-02-14T10:47:25.108Z"
+        }
+      ]
+    },
+    {
+      "id": "req-1771068726313",
+      "title": "Yanlış bilgilendirme 2",
+      "description": "Konudan bağımsız bilgilendirmeler almak istemiyorum",
+      "category": "support",
+      "status": "pending",
+      "userId": "user-standard",
+      "createdAt": "2026-02-14T11:32:06.313Z",
+      "updatedAt": "2026-02-14T11:34:16.314Z",
+      "comments": [
+        {
+          "id": "comment-1771068856313",
+          "requestId": "req-1771068726313",
+          "userId": "user-standard",
+          "userName": "Standart Kullanıcı",
+          "text": "Destek bekliyorum",
+          "createdAt": "2026-02-14T11:34:16.313Z"
+        }
+      ]
+    }
+  ]
+}
